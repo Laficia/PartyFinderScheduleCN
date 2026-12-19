@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <DALAMUD_HOME Condition="'$(DALAMUD_HOME)' == ''">$(APPDATA)\XIVLauncherCN\addon\Hooks\dev</DALAMUD_HOME>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Lumina" HintPath="$(DALAMUD_HOME)/Lumina.dll" />
+    <Reference Include="Lumina.Excel" HintPath="$(DALAMUD_HOME)/Lumina.Excel.dll" />
+    <Reference Include="Dalamud" HintPath="$(DALAMUD_HOME)/Dalamud.dll" />
+    <Reference Include="Dalamud.Bindings.ImGui" HintPath="$(DALAMUD_HOME)/Dalamud.Bindings.ImGui.dll" />
+    <Compile Include="../../src/Schedule.cs" Link="Schedule.cs" />
+    <Compile Include="../../src/CommentLayout.cs" Link="CommentLayout.cs" />
+    <Compile Include="../../src/NativeComment.cs" Link="NativeComment.cs" />
+  </ItemGroup>
+</Project>

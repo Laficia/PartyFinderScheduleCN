@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="GameComments/**/*.cs" />
+    <Compile Include="../src/Schedule.cs" Link="Schedule.cs" />
+    <Compile Include="../src/RecruitmentRunner.cs" Link="RecruitmentRunner.cs" />
+    <Compile Include="../src/RecruitmentReceiptRefresh.cs" Link="RecruitmentReceiptRefresh.cs" />
+    <Compile Include="../src/RecruitmentSlotPolicy.cs" Link="RecruitmentSlotPolicy.cs" />
+    <Compile Include="../src/RecruitmentCommentFilter.Analysis.cs" Link="RecruitmentCommentFilter.Analysis.cs" />
+  </ItemGroup>
+</Project>

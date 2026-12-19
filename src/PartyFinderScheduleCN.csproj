@@ -1,0 +1,19 @@
+<Project>
+  <PropertyGroup>
+    <DALAMUD_HOME Condition="'$(DALAMUD_HOME)' == '' and '$(OS)' == 'Windows_NT'">$(APPDATA)\XIVLauncherCN\addon\Hooks\dev</DALAMUD_HOME>
+  </PropertyGroup>
+  <Import Project="Sdk.props" Sdk="Dalamud.NET.Sdk" Version="15.0.0" />
+  <PropertyGroup>
+    <Version>0.0.27</Version>
+    <Authors>PartyFinderScheduleCN</Authors>
+    <Description>国服队员招募助手</Description>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="KamiToolKit" HintPath="..\lib\native\KamiToolKit.dll" Private="true" ExternallyResolved="true" />
+    <Reference Include="FFXIVClientStructs.Expansion" HintPath="..\lib\native\FFXIVClientStructs.Expansion.dll" Private="true" ExternallyResolved="true" />
+    <Content Include="..\lib\native\KamiToolKit.LICENSE" Link="KamiToolKit.LICENSE" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\lib\native\FFXIVClientStructs.Expansion.LICENSE" Link="FFXIVClientStructs.Expansion.LICENSE" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Import Project="Sdk.targets" Sdk="Dalamud.NET.Sdk" Version="15.0.0" />
+</Project>

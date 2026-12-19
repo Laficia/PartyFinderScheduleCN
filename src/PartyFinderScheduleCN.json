@@ -1,0 +1,17 @@
+{
+  "Author": "PartyFinderScheduleCN",
+  "Name": "Party Finder",
+  "InternalName": "PartyFinderScheduleCN",
+  "Punchline": "定时排班招募、自动续期与屏蔽词检查（/zm）",
+  "Description": "国服招募助手，输入 /zm 打开面板。\n支持按北京时间定时开关招募、自动续期当前招募、保存直发与草稿预设、防锁位、一键锁驯兽师，以及屏蔽词标红预览和行数/字节检查。",
+  "RepoUrl": "https://github.com/Laficia/PartyFinderScheduleCN",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "Tags": [
+    "party finder",
+    "recruitment",
+    "schedule"
+  ]
+}
